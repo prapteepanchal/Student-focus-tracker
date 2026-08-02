@@ -1,0 +1,81 @@
+<section class="tracker-page">
+
+    <div class="page-header">
+        <h1>🎯 Focus Tracker</h1>
+        <p>Real-time student focus monitoring.</p>
+    </div>
+
+    <div class="tracker-grid">
+
+        <!-- Camera -->
+
+        <div class="tracker-card">
+
+            <h2>Camera Feed</h2>
+
+            <div class="camera-box">
+
+                <video id="camera" autoplay muted></video>
+
+            </div>
+
+            <button id="startCamera">
+                📷 Start Camera
+            </button>
+
+        </div>
+
+        <!-- Focus -->
+
+        <div class="tracker-card">
+
+            <h2>Live Status</h2>
+
+            <div class="status-list">
+
+                <div class="status-item">
+                    <span>Focus Score</span>
+                    <strong id="liveFocus">91%</strong>
+                </div>
+
+                <div class="status-item">
+                    <span>Face Detected</span>
+                    <strong id="faceStatus">Yes</strong>
+                </div>
+
+                <div class="status-item">
+                    <span>Eye Status</span>
+                    <strong id="eyeStatus">Open</strong>
+                </div>
+
+                <div class="status-item">
+                    <span>Blink Count</span>
+                    <strong id="blinkCount">12</strong>
+                </div>
+
+                <div class="status-item">
+                    <span>Session Time</span>
+                    <strong id="sessionTime">00:00:00</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- AI Observation -->
+
+    <div class="tracker-card">
+
+        <h2>🤖 AI Observation</h2>
+
+        <p id="aiObservation">
+
+            Student is maintaining good focus.
+
+        </p>
+
+    </div>
+
+</section>

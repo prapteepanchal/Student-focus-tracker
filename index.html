@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FocusAI | Smart Study Assistant</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-brain"></i>
+            <span>FocusAI</span>
+        </div>
+
+        <ul class="menu">
+
+            <li onclick="loadPage('dashboard')" class="active">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </li>
+
+            <li onclick="loadPage('tracker')">
+                <i class="fa-solid fa-eye"></i>
+                <span>Focus Tracker</span>
+            </li>
+
+            <li onclick="loadPage('planner')">
+                <i class="fa-solid fa-calendar-days"></i>
+                <span>AI Study Coach</span>
+            </li>
+
+            <li onclick="loadPage('learningHub')">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>AI Learning Hub</span>
+            </li>
+
+            <li onclick="loadPage('analytics')">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Analytics</span>
+            </li>
+
+            <li onclick="loadPage('achievements')">
+                <i class="fa-solid fa-trophy"></i>
+                <span>Achievements</span>
+            </li>
+
+            <li onclick="loadPage('settings')">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- ================= Main Content ================= -->
+
+    <main class="main-content">
+
+        <!-- ================= Top Navigation ================= -->
+
+        <nav class="topbar">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="text" placeholder="Search...">
+
+            </div>
+
+            <div class="top-right">
+
+                <div class="offline-status">
+                    🟢 Offline AI Active
+                </div>
+
+                <div id="liveClock"></div>
+
+                <i class="fa-regular fa-bell notification"></i>
+
+                <div class="profile">
+
+                    <i class="fa-solid fa-user-circle fa-2x"></i>
+
+                    <div>
+
+                        <strong id="studentName">Nihaar</strong><br>
+
+                        <small>AI & DS Student</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+        <!-- ================= Dynamic Page Container ================= -->
+
+        <div id="content">
+
+            <!-- dashboard.html, planner.html etc. will load here -->
+
+        </div>
+
+    </main>
+
+    <!-- ================= Scripts ================= -->
+
+    <!-- Chart JS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Project Scripts -->
+    <script src="js/storage.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/planner.js"></script>
+    <script src="js/tracker.js"></script>
+    <script src="js/analytics.js"></script>
+    <script src="js/learningHub.js"></script>
+    <script src="js/chart.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
